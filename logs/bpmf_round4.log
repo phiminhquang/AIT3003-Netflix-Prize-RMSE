@@ -1,0 +1,63 @@
+[2026-12-14 07:31:19] [INFO] bpmf_round4: TemporalBiasModel fit complete | val_rmse=0.94767
+[2026-12-14 07:31:28] [INFO] bpmf_round4: Starting E27c_GPU_BPMF_K200
+[2026-12-14 07:33:16] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 01/75 (kept=00) | draw=0.93707 | BMA_val=0.93707 | 12.2s
+[2026-12-14 07:33:29] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 02/75 (kept=00) | draw=0.93891 | BMA_val=0.93891 | 12.1s
+[2026-12-14 07:33:40] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 03/75 (kept=00) | draw=0.94195 | BMA_val=0.94195 | 11.9s
+[2026-12-14 07:33:52] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 04/75 (kept=00) | draw=0.94381 | BMA_val=0.94381 | 11.9s
+[2026-12-14 07:34:05] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 05/75 (kept=00) | draw=0.94465 | BMA_val=0.94465 | 12.4s
+[2026-12-14 07:34:17] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 06/75 (kept=00) | draw=0.94617 | BMA_val=0.94617 | 12.2s
+[2026-12-14 07:34:51] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 09/75 (kept=00) | draw=0.95111 | BMA_val=0.95111 | 11.4s
+[2026-12-14 07:35:26] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 12/75 (kept=00) | draw=0.95379 | BMA_val=0.95379 | 11.6s
+[2026-12-14 07:36:00] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 15/75 (kept=00) | draw=0.95612 | BMA_val=0.95612 | 11.7s
+[2026-12-14 07:36:36] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 18/75 (kept=03) | draw=0.95702 | BMA_val=0.92209 | 11.9s
+[2026-12-14 07:37:11] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 21/75 (kept=06) | draw=0.95888 | BMA_val=0.91299 | 11.9s
+[2026-12-14 07:37:47] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 24/75 (kept=09) | draw=0.95877 | BMA_val=0.90967 | 12.4s
+[2026-12-14 07:38:24] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 27/75 (kept=12) | draw=0.95979 | BMA_val=0.90793 | 11.9s
+[2026-12-14 07:39:00] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 30/75 (kept=15) | draw=0.96054 | BMA_val=0.90691 | 11.9s
+[2026-12-14 07:39:36] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 33/75 (kept=18) | draw=0.96146 | BMA_val=0.90618 | 12.4s
+[2026-12-14 07:40:12] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 36/75 (kept=21) | draw=0.96067 | BMA_val=0.90562 | 11.9s
+[2026-12-14 07:40:48] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 39/75 (kept=24) | draw=0.96137 | BMA_val=0.90521 | 11.9s
+[2026-12-14 07:41:23] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 42/75 (kept=27) | draw=0.96209 | BMA_val=0.90486 | 11.8s
+[2026-12-14 07:41:59] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 45/75 (kept=30) | draw=0.96224 | BMA_val=0.90459 | 11.9s
+[2026-12-14 07:42:35] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 48/75 (kept=33) | draw=0.96195 | BMA_val=0.90433 | 11.9s
+[2026-12-14 07:43:10] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 51/75 (kept=36) | draw=0.96329 | BMA_val=0.90413 | 11.9s
+[2026-12-14 07:43:46] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 54/75 (kept=39) | draw=0.96336 | BMA_val=0.90394 | 11.9s
+[2026-12-14 07:44:21] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 57/75 (kept=42) | draw=0.96295 | BMA_val=0.90375 | 11.9s
+[2026-12-14 07:44:57] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 60/75 (kept=45) | draw=0.96335 | BMA_val=0.90359 | 11.9s
+[2026-12-14 07:45:33] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 63/75 (kept=48) | draw=0.96312 | BMA_val=0.90344 | 11.9s
+[2026-12-14 07:46:08] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 66/75 (kept=51) | draw=0.96295 | BMA_val=0.90332 | 11.9s
+[2026-12-14 07:46:44] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 69/75 (kept=54) | draw=0.96427 | BMA_val=0.90321 | 11.9s
+[2026-12-14 07:47:19] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 72/75 (kept=57) | draw=0.96359 | BMA_val=0.90309 | 11.1s
+[2026-12-14 07:47:54] [INFO] bpmf_round4: GPU BPMF(K=200) Gibbs 75/75 (kept=60) | draw=0.96441 | BMA_val=0.90298 | 12.2s
+[2026-12-14 07:47:54] [INFO] bpmf_round4: Finished E27c_GPU_BPMF_K200 validation 0.902984
+[2026-12-14 07:47:54] [INFO] bpmf_round4: Starting E27d_GPU_BPMF_K300
+[2026-12-14 07:50:57] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 01/75 (kept=00) | draw=0.93546 | BMA_val=0.93546 | 17.4s
+[2026-12-14 07:51:14] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 02/75 (kept=00) | draw=0.93830 | BMA_val=0.93830 | 17.4s
+[2026-12-14 07:51:32] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 03/75 (kept=00) | draw=0.94258 | BMA_val=0.94258 | 17.2s
+[2026-12-14 07:51:49] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 04/75 (kept=00) | draw=0.94482 | BMA_val=0.94482 | 17.2s
+[2026-12-14 07:52:06] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 05/75 (kept=00) | draw=0.94888 | BMA_val=0.94888 | 17.2s
+[2026-12-14 07:52:24] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 06/75 (kept=00) | draw=0.95240 | BMA_val=0.95240 | 17.5s
+[2026-12-14 07:53:15] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 09/75 (kept=00) | draw=0.96017 | BMA_val=0.96017 | 17.1s
+[2026-12-14 07:54:06] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 12/75 (kept=00) | draw=0.96467 | BMA_val=0.96467 | 17.2s
+[2026-12-14 07:54:58] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 15/75 (kept=00) | draw=0.96830 | BMA_val=0.96830 | 17.5s
+[2026-12-14 07:55:50] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 18/75 (kept=03) | draw=0.96991 | BMA_val=0.92834 | 17.2s
+[2026-12-14 07:56:42] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 21/75 (kept=06) | draw=0.97118 | BMA_val=0.91702 | 17.2s
+[2026-12-14 07:57:33] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 24/75 (kept=09) | draw=0.97203 | BMA_val=0.91284 | 17.2s
+[2026-12-14 07:58:25] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 27/75 (kept=12) | draw=0.97444 | BMA_val=0.91076 | 17.1s
+[2026-12-14 07:59:16] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 30/75 (kept=15) | draw=0.97445 | BMA_val=0.90945 | 17.1s
+[2026-12-14 08:00:08] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 33/75 (kept=18) | draw=0.97567 | BMA_val=0.90853 | 17.2s
+[2026-12-14 08:01:00] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 36/75 (kept=21) | draw=0.97669 | BMA_val=0.90786 | 17.5s
+[2026-12-14 08:01:52] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 39/75 (kept=24) | draw=0.97734 | BMA_val=0.90726 | 17.3s
+[2026-12-14 08:02:44] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 42/75 (kept=27) | draw=0.97778 | BMA_val=0.90675 | 17.3s
+[2026-12-14 08:03:36] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 45/75 (kept=30) | draw=0.97895 | BMA_val=0.90642 | 17.3s
+[2026-12-14 08:04:28] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 48/75 (kept=33) | draw=0.97968 | BMA_val=0.90611 | 17.1s
+[2026-12-14 08:05:19] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 51/75 (kept=36) | draw=0.97944 | BMA_val=0.90581 | 17.0s
+[2026-12-14 08:06:08] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 54/75 (kept=39) | draw=0.98122 | BMA_val=0.90557 | 15.8s
+[2026-12-14 08:06:54] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 57/75 (kept=42) | draw=0.98080 | BMA_val=0.90533 | 15.4s
+[2026-12-14 08:07:40] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 60/75 (kept=45) | draw=0.98280 | BMA_val=0.90511 | 15.5s
+[2026-12-14 08:08:26] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 63/75 (kept=48) | draw=0.98282 | BMA_val=0.90492 | 15.4s
+[2026-12-14 08:09:13] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 66/75 (kept=51) | draw=0.98184 | BMA_val=0.90474 | 15.8s
+[2026-12-14 08:10:01] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 69/75 (kept=54) | draw=0.98289 | BMA_val=0.90455 | 15.8s
+[2026-12-14 08:10:48] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 72/75 (kept=57) | draw=0.98403 | BMA_val=0.90440 | 15.8s
+[2026-12-14 08:11:35] [INFO] bpmf_round4: GPU BPMF(K=300) Gibbs 75/75 (kept=60) | draw=0.98379 | BMA_val=0.90424 | 15.7s
+[2026-12-14 08:11:35] [INFO] bpmf_round4: Finished E27d_GPU_BPMF_K300 validation 0.904244

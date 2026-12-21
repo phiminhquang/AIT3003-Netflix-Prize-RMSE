@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /venv/main/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/netflix-rmse-research
+plugins: anyio-4.16.0, platformdirs-4.14.8
+collecting ... collected 16 items
+
+tests/test_3090_models_smoke.py::test_rtx3090_suite_smoke PASSED         [  6%]
+tests/test_metrics_and_leakage.py::test_rmse_exact_values PASSED         [ 12%]
+tests/test_metrics_and_leakage.py::test_rmse_clipping_behavior PASSED    [ 18%]
+tests/test_metrics_and_leakage.py::test_clip_predictions_bounds PASSED   [ 25%]
+tests/test_metrics_and_leakage.py::test_rmse_shape_mismatch_raises PASSED [ 31%]
+tests/test_metrics_and_leakage.py::test_error_breakdown_by_bins PASSED   [ 37%]
+tests/test_models_smoke.py::test_baselines_reduce_rmse PASSED            [ 43%]
+tests/test_models_smoke.py::test_mf_and_temporal_models_converge_and_checkpoint PASSED [ 50%]
+tests/test_models_smoke.py::test_deep_and_graph_models_smoke PASSED      [ 56%]
+tests/test_round4.py::test_cpp_learns_opposite_movie_preferences PASSED  [ 62%]
+tests/test_round4.py::test_phase6_refuses_second_read PASSED             [ 68%]
+tests/test_round4.py::test_nested_folds_exclude_both_scored_partitions PASSED [ 75%]
+tests/test_round4.py::test_shared_implicit_history_stays_stable PASSED   [ 81%]
+tests/test_round4.py::test_attention_ignores_queried_movie_rating PASSED [ 87%]
+tests/test_round4.py::test_unlabeled_queries_work_without_labels PASSED  [ 93%]
+tests/test_round4.py::test_cpu_xgboost_cannot_be_recorded_as_gpu PASSED  [100%]
+
+============================= 16 passed in 15.87s ==============================

@@ -1,0 +1,50 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.uv_cache/
+.uv_python/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw & processed datasets (too large for GitHub; see README.md for download steps)
+data/raw/
+data/processed/
+*.tar
+*.tar.gz
+*.gz
+*.zip
+*.npy
+*.npz
+*.parquet
+
+# Model checkpoints & large prediction arrays
+checkpoints/
+results/predictions/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Runtime logs & OS artifacts
+logs/*.log
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Report build artifacts
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
+!logs/*.log

@@ -1,0 +1,760 @@
+{
+  "metadata": {
+    "n_users": 480189,
+    "n_movies": 17770,
+    "total_ratings": 100480507,
+    "train_ratings": 99072112,
+    "val_ratings": 704198,
+    "test_ratings": 704197,
+    "sparsity": 0.988224,
+    "train_global_mean": 3.603304257811724,
+    "train_global_std": 1.0845746535634737,
+    "val_mean": 3.6750033371296142,
+    "test_mean": 3.672253644931745,
+    "min_day": 10,
+    "max_day": 2252,
+    "train_rating_histogram": {
+      "1": 4544779,
+      "2": 9995998,
+      "3": 28458811,
+      "4": 33288865,
+      "5": 22783659
+    },
+    "split_protocol": "official_probe_50_50_val_test_seed42",
+    "seed": 42,
+    "preprocessing_time_sec": 238.04
+  },
+  "summary_table": [
+    {
+      "id": "E01",
+      "model": "Global Mean",
+      "val_rmse": 1.128393,
+      "val_mae": 0.951932,
+      "test_rmse": 1.130853,
+      "test_mae": 0.953555
+    },
+    {
+      "id": "E02",
+      "model": "Movie Mean (Reg)",
+      "val_rmse": 1.05202,
+      "val_mae": 0.849316,
+      "test_rmse": 1.053407,
+      "test_mae": 0.850404
+    },
+    {
+      "id": "E03",
+      "model": "User Mean (Reg)",
+      "val_rmse": 1.06277,
+      "val_mae": 0.855233,
+      "test_rmse": 1.064896,
+      "test_mae": 0.85696
+    },
+    {
+      "id": "E04",
+      "model": "Baseline Bias (ALS)",
+      "val_rmse": 0.982263,
+      "val_mae": 0.772291,
+      "test_rmse": 0.983506,
+      "test_mae": 0.7733
+    },
+    {
+      "id": "E05",
+      "model": "Item-KNN (Residual)",
+      "val_rmse": 0.936623,
+      "val_mae": 0.722055,
+      "test_rmse": 0.937509,
+      "test_mae": 0.722436
+    },
+    {
+      "id": "E06",
+      "model": "Biased MF (K=64)",
+      "val_rmse": 0.916036,
+      "val_mae": 0.708829,
+      "test_rmse": 0.916578,
+      "test_mae": 0.709389
+    },
+    {
+      "id": "E07",
+      "model": "Biased MF (K=128)",
+      "val_rmse": 0.918364,
+      "val_mae": 0.711284,
+      "test_rmse": 0.918901,
+      "test_mae": 0.711833
+    },
+    {
+      "id": "E08",
+      "model": "ALS-WR (K=32)",
+      "val_rmse": 0.921769,
+      "val_mae": 0.711036,
+      "test_rmse": 0.922317,
+      "test_mae": 0.71121
+    },
+    {
+      "id": "E09",
+      "model": "SVD++ (K=64)",
+      "val_rmse": 0.902259,
+      "val_mae": 0.701797,
+      "test_rmse": 0.902821,
+      "test_mae": 0.702523
+    },
+    {
+      "id": "E10",
+      "model": "TimeSVD++ (K=64)",
+      "val_rmse": 0.895995,
+      "val_mae": 0.694933,
+      "test_rmse": 0.896602,
+      "test_mae": 0.695766
+    },
+    {
+      "id": "E11a",
+      "model": "TimeSVD++ Tuned (K=128, s42)",
+      "val_rmse": 0.895595,
+      "val_mae": 0.695744,
+      "test_rmse": 0.896393,
+      "test_mae": 0.696536
+    },
+    {
+      "id": "E11b",
+      "model": "TimeSVD++ Tuned (K=128, b45, s123)",
+      "val_rmse": 0.895008,
+      "val_mae": 0.695665,
+      "test_rmse": 0.895819,
+      "test_mae": 0.696494
+    },
+    {
+      "id": "E11c",
+      "model": "TimeSVD++ OverReg (K=200, Reg=0.038)",
+      "val_rmse": 0.905368,
+      "val_mae": 0.705419,
+      "test_rmse": 0.905787,
+      "test_mae": 0.706105
+    },
+    {
+      "id": "E11d",
+      "model": "TimeSVD++ SweetSpot (K=200, Reg=0.018)",
+      "val_rmse": 0.895467,
+      "val_mae": 0.695925,
+      "test_rmse": 0.896052,
+      "test_mae": 0.696597
+    },
+    {
+      "id": "E12",
+      "model": "Sparse I-AutoRec (H=96, GPU)",
+      "val_rmse": 0.926915,
+      "val_mae": 0.711968,
+      "test_rmse": 0.927826,
+      "test_mae": 0.712682
+    },
+    {
+      "id": "E12b",
+      "model": "Sparse I-AutoRec HighReg (H=96, GPU)",
+      "val_rmse": 0.922943,
+      "val_mae": 0.706646,
+      "test_rmse": 0.92391,
+      "test_mae": 0.707366
+    },
+    {
+      "id": "E13",
+      "model": "Deep User DAE (384-256, GPU)",
+      "val_rmse": 0.950625,
+      "val_mae": 0.738713,
+      "test_rmse": 0.951726,
+      "test_mae": 0.739913
+    },
+    {
+      "id": "E14",
+      "model": "Temporal NeuMF (GPU)",
+      "val_rmse": 0.927535,
+      "val_mae": 0.717998,
+      "test_rmse": 0.928226,
+      "test_mae": 0.71833
+    },
+    {
+      "id": "E15",
+      "model": "Explicit LightGCN (K=48, L=2)",
+      "val_rmse": 0.962877,
+      "val_mae": 0.75324,
+      "test_rmse": 0.963718,
+      "test_mae": 0.75387
+    },
+    {
+      "id": "E16",
+      "model": "Ensemble: Simplex NNLS",
+      "val_rmse": 0.889264,
+      "val_mae": 0.689988,
+      "test_rmse": 0.889973,
+      "test_mae": 0.690733
+    },
+    {
+      "id": "E17",
+      "model": "Ensemble: Ridge Linear Blend",
+      "val_rmse": 0.887841,
+      "val_mae": 0.682743,
+      "test_rmse": 0.888528,
+      "test_mae": 0.683451
+    },
+    {
+      "id": "E18",
+      "model": "Ensemble: LightGBM Context Stacking",
+      "val_rmse": 0.884031,
+      "val_mae": 0.679868,
+      "test_rmse": 0.884306,
+      "test_mae": 0.680194
+    },
+    {
+      "id": "E19",
+      "model": "Ensemble: Final Hybrid (LGB + Ridge)",
+      "val_rmse": 0.884016,
+      "val_mae": 0.679909,
+      "test_rmse": 0.884333,
+      "test_mae": 0.680269
+    }
+  ],
+  "ridge_weights": {
+    "Item-KNN (Residual)": 0.038324483782335404,
+    "Biased MF (K=128)": -0.08464758593423981,
+    "ALS-WR (K=32)": 0.13316775499685723,
+    "SVD++ (K=64)": 0.04144799188485698,
+    "TimeSVD++ (K=64)": -0.03578449543204965,
+    "TimeSVD++ Tuned (K=128, s42)": 0.28422627430534525,
+    "TimeSVD++ Tuned (K=128, b45, s123)": 0.2988577537910915,
+    "TimeSVD++ OverReg (K=200, Reg=0.038)": 0.1689745641699408,
+    "TimeSVD++ SweetSpot (K=200, Reg=0.018)": 0.045235157790320016,
+    "Sparse I-AutoRec (H=96, GPU)": 0.0661652148064104,
+    "Sparse I-AutoRec HighReg (H=96, GPU)": 0.11595784843161923,
+    "Deep User DAE (384-256, GPU)": -0.013265417221114259,
+    "Temporal NeuMF (GPU)": 0.053861690465999035,
+    "Explicit LightGCN (K=48, L=2)": -0.06907880340408161
+  },
+  "nnls_weights": {
+    "Item-KNN (Residual)": 1.0797760649553461e-17,
+    "Biased MF (K=128)": 1.2893724860150074e-18,
+    "ALS-WR (K=32)": 0.03714622520106794,
+    "SVD++ (K=64)": 1.0718853676414913e-17,
+    "TimeSVD++ (K=64)": 0.0952478393683149,
+    "TimeSVD++ Tuned (K=128, s42)": 0.29271665247155715,
+    "TimeSVD++ Tuned (K=128, b45, s123)": 0.22344203910663477,
+    "TimeSVD++ OverReg (K=200, Reg=0.038)": 0.004587960671748253,
+    "TimeSVD++ SweetSpot (K=200, Reg=0.018)": 0.0786587950536203,
+    "Sparse I-AutoRec (H=96, GPU)": 0.07816936573586987,
+    "Sparse I-AutoRec HighReg (H=96, GPU)": 0.14963586600200102,
+    "Deep User DAE (384-256, GPU)": 0.0,
+    "Temporal NeuMF (GPU)": 0.040395256389185806,
+    "Explicit LightGCN (K=48, L=2)": 0.0
+  },
+  "lgb_top_features": [
+    [
+      "TimeSVD++ Tuned (K=128, b45, s123)",
+      1457656.0643540144
+    ],
+    [
+      "pred_mean",
+      860339.0264586449
+    ],
+    [
+      "TimeSVD++ Tuned (K=128, s42)",
+      799544.7320641042
+    ],
+    [
+      "TimeSVD++ SweetSpot (K=200, Reg=0.018)",
+      384842.86027665145
+    ],
+    [
+      "TimeSVD++ (K=64)",
+      109767.67511940002
+    ],
+    [
+      "Sparse I-AutoRec HighReg (H=96, GPU)",
+      30649.612950086594
+    ],
+    [
+      "SVD++ (K=64)",
+      24892.180920434
+    ],
+    [
+      "user_train_std",
+      21088.93417062759
+    ],
+    [
+      "log1p_user_cnt",
+      18335.271192479133
+    ],
+    [
+      "user_train_mean",
+      17830.347825717923
+    ],
+    [
+      "pred_max",
+      17486.60130929947
+    ],
+    [
+      "TimeSVD++ OverReg (K=200, Reg=0.038)",
+      15978.334698605537
+    ],
+    [
+      "movie_train_mean",
+      14452.971470499038
+    ],
+    [
+      "movie_train_std",
+      13629.135667395592
+    ],
+    [
+      "pred_min",
+      12917.730816912652
+    ]
+  ],
+  "hybrid_w_lgb": 0.9400000000000001,
+  "ablation_study": [
+    {
+      "stage": "1. Global Mean",
+      "val_rmse": 1.128393,
+      "test_rmse": 1.130853,
+      "test_mae": 0.953555
+    },
+    {
+      "stage": "2. +User/Movie Bias",
+      "val_rmse": 0.982263,
+      "test_rmse": 0.983506,
+      "test_mae": 0.7733
+    },
+    {
+      "stage": "3. +Biased MF (K=128)",
+      "val_rmse": 0.918364,
+      "test_rmse": 0.918901,
+      "test_mae": 0.711833
+    },
+    {
+      "stage": "4. +Implicit Feedback (SVD++)",
+      "val_rmse": 0.902259,
+      "test_rmse": 0.902821,
+      "test_mae": 0.702523
+    },
+    {
+      "stage": "5. +Temporal Dynamics (TimeSVD++)",
+      "val_rmse": 0.895995,
+      "test_rmse": 0.896602,
+      "test_mae": 0.695766
+    },
+    {
+      "stage": "6. +Refined TimeSVD++ (K=200, Reg=0.018)",
+      "val_rmse": 0.895467,
+      "test_rmse": 0.896052,
+      "test_mae": 0.696597
+    },
+    {
+      "stage": "7. +Multi-Family Ridge Blend",
+      "val_rmse": 0.887841,
+      "test_rmse": 0.888528,
+      "test_mae": 0.683451
+    },
+    {
+      "stage": "8. +Context GBDT Stacking (Final)",
+      "val_rmse": 0.884016,
+      "test_rmse": 0.884333,
+      "test_mae": 0.680269
+    }
+  ],
+  "family_ablation": {
+    "mf_only_ridge_val_rmse": 0.88883,
+    "mf_only_ridge_test_rmse": 0.889461,
+    "mf_plus_dl_ridge_val_rmse": 0.887914,
+    "mf_plus_dl_ridge_test_rmse": 0.888604,
+    "all_models_ridge_test_rmse": 0.888528,
+    "final_hybrid_test_rmse": 0.884333
+  },
+  "error_analysis": {
+    "overall_test_rmse": 0.884333,
+    "overall_test_mae": 0.680269,
+    "by_user_activity": [
+      {
+        "bucket": "<10",
+        "count": 20254,
+        "rmse": 1.0288757794342045,
+        "mae": 0.8106919843764204,
+        "bias_mean_err": -0.010332260272386833
+      },
+      {
+        "bucket": "10-49",
+        "count": 204961,
+        "rmse": 0.955721949202036,
+        "mae": 0.7427120084081753,
+        "bias_mean_err": 0.00036506467911965874
+      },
+      {
+        "bucket": "50-199",
+        "count": 255809,
+        "rmse": 0.8847715040696326,
+        "mae": 0.6805080838381427,
+        "bias_mean_err": 0.003388549864921956
+      },
+      {
+        "bucket": "200-499",
+        "count": 142263,
+        "rmse": 0.8122472465684288,
+        "mae": 0.623049625785591,
+        "bias_mean_err": 2.0743442032710796e-05
+      },
+      {
+        "bucket": "500+",
+        "count": 80910,
+        "rmse": 0.7698368327251968,
+        "mae": 0.589295475840377,
+        "bias_mean_err": 0.010723922423859077
+      }
+    ],
+    "by_movie_popularity": [
+      {
+        "bucket": "<500",
+        "count": 25296,
+        "rmse": 0.9856634728921295,
+        "mae": 0.7703646913189665,
+        "bias_mean_err": 0.010128512361206486
+      },
+      {
+        "bucket": "500-2k",
+        "count": 44262,
+        "rmse": 0.9359250761693432,
+        "mae": 0.7210781309366668,
+        "bias_mean_err": -0.0014567991644500915
+      },
+      {
+        "bucket": "2k-10k",
+        "count": 108092,
+        "rmse": 0.8942385930166298,
+        "mae": 0.6850770902625727,
+        "bias_mean_err": 0.0009210410369729341
+      },
+      {
+        "bucket": "10k-50k",
+        "count": 236885,
+        "rmse": 0.8712201917928161,
+        "mae": 0.669755859905613,
+        "bias_mean_err": 0.0002281775014489102
+      },
+      {
+        "bucket": "50k+",
+        "count": 289662,
+        "rmse": 0.8737275240914005,
+        "mae": 0.6729694420093538,
+        "bias_mean_err": 0.004341821028898809
+      }
+    ],
+    "by_true_rating": [
+      {
+        "bucket": "1 sao",
+        "count": 36953,
+        "rmse": 1.9526387215340097,
+        "mae": 1.790589291223624,
+        "bias_mean_err": 1.790589291223624
+      },
+      {
+        "bucket": "2 sao",
+        "count": 67997,
+        "rmse": 1.207602843351018,
+        "mae": 1.0555346649983441,
+        "bias_mean_err": 1.0333462309195336
+      },
+      {
+        "bucket": "3 sao",
+        "count": 176111,
+        "rmse": 0.6600407227485687,
+        "mae": 0.5347110857626385,
+        "bias_mean_err": 0.3737225211397504
+      },
+      {
+        "bucket": "4 sao",
+        "count": 230970,
+        "rmse": 0.5491821568650317,
+        "mae": 0.4274101685134705,
+        "bias_mean_err": -0.22700071330761484
+      },
+      {
+        "bucket": "5 sao",
+        "count": 192166,
+        "rmse": 0.9245867619915257,
+        "mae": 0.7712882734097635,
+        "bias_mean_err": -0.7712882734097635
+      }
+    ],
+    "by_time_period": [
+      {
+        "bucket": "1999-2001",
+        "count": 881,
+        "rmse": 0.9876276789579572,
+        "mae": 0.7900793929917317,
+        "bias_mean_err": -0.02535452894130711
+      },
+      {
+        "bucket": "2002-2003",
+        "count": 4367,
+        "rmse": 0.963081649080773,
+        "mae": 0.7595282284760874,
+        "bias_mean_err": 0.0024545262327777292
+      },
+      {
+        "bucket": "2004",
+        "count": 29302,
+        "rmse": 0.9410696203105362,
+        "mae": 0.731048778632128,
+        "bias_mean_err": 0.0005577176506222657
+      },
+      {
+        "bucket": "2005 H1",
+        "count": 177796,
+        "rmse": 0.914688535108749,
+        "mae": 0.7040052589841783,
+        "bias_mean_err": 0.0022297056248980316
+      },
+      {
+        "bucket": "2005 H2",
+        "count": 491851,
+        "rmse": 0.8686178082846872,
+        "mae": 0.6677636512521669,
+        "bias_mean_err": 0.002443510335854002
+      }
+    ]
+  },
+  "error_correlation_models": [
+    "Item-KNN (Residual)",
+    "Biased MF (K=128)",
+    "ALS-WR (K=32)",
+    "SVD++ (K=64)",
+    "TimeSVD++ (K=64)",
+    "TimeSVD++ Tuned (K=128, s42)",
+    "TimeSVD++ Tuned (K=128, b45, s123)",
+    "TimeSVD++ OverReg (K=200, Reg=0.038)",
+    "TimeSVD++ SweetSpot (K=200, Reg=0.018)",
+    "Sparse I-AutoRec (H=96, GPU)",
+    "Sparse I-AutoRec HighReg (H=96, GPU)",
+    "Deep User DAE (384-256, GPU)",
+    "Temporal NeuMF (GPU)",
+    "Explicit LightGCN (K=48, L=2)"
+  ],
+  "error_correlation_matrix": [
+    [
+      1.0,
+      0.9796,
+      0.9733,
+      0.9558,
+      0.9425,
+      0.9317,
+      0.9341,
+      0.9561,
+      0.9381,
+      0.9529,
+      0.9535,
+      0.9494,
+      0.9359,
+      0.977
+    ],
+    [
+      0.9796,
+      1.0,
+      0.9828,
+      0.9756,
+      0.9604,
+      0.9482,
+      0.9506,
+      0.9702,
+      0.9554,
+      0.9642,
+      0.9655,
+      0.9502,
+      0.9516,
+      0.968
+    ],
+    [
+      0.9733,
+      0.9828,
+      1.0,
+      0.9633,
+      0.9489,
+      0.9384,
+      0.9407,
+      0.9544,
+      0.9441,
+      0.9684,
+      0.9715,
+      0.9477,
+      0.9518,
+      0.9583
+    ],
+    [
+      0.9558,
+      0.9756,
+      0.9633,
+      1.0,
+      0.9809,
+      0.9781,
+      0.9793,
+      0.9748,
+      0.98,
+      0.9505,
+      0.9526,
+      0.9458,
+      0.9454,
+      0.9389
+    ],
+    [
+      0.9425,
+      0.9604,
+      0.9489,
+      0.9809,
+      1.0,
+      0.99,
+      0.9914,
+      0.9892,
+      0.9961,
+      0.9384,
+      0.9406,
+      0.9275,
+      0.9423,
+      0.9237
+    ],
+    [
+      0.9317,
+      0.9482,
+      0.9384,
+      0.9781,
+      0.99,
+      1.0,
+      0.9967,
+      0.9742,
+      0.9939,
+      0.9314,
+      0.9345,
+      0.9244,
+      0.9376,
+      0.9078
+    ],
+    [
+      0.9341,
+      0.9506,
+      0.9407,
+      0.9793,
+      0.9914,
+      0.9967,
+      1.0,
+      0.9757,
+      0.9966,
+      0.9333,
+      0.9363,
+      0.9257,
+      0.9391,
+      0.9108
+    ],
+    [
+      0.9561,
+      0.9702,
+      0.9544,
+      0.9748,
+      0.9892,
+      0.9742,
+      0.9757,
+      1.0,
+      0.9838,
+      0.9387,
+      0.9394,
+      0.9342,
+      0.94,
+      0.9475
+    ],
+    [
+      0.9381,
+      0.9554,
+      0.9441,
+      0.98,
+      0.9961,
+      0.9939,
+      0.9966,
+      0.9838,
+      1.0,
+      0.935,
+      0.9374,
+      0.9258,
+      0.9402,
+      0.9177
+    ],
+    [
+      0.9529,
+      0.9642,
+      0.9684,
+      0.9505,
+      0.9384,
+      0.9314,
+      0.9333,
+      0.9387,
+      0.935,
+      1.0,
+      0.9695,
+      0.9232,
+      0.9428,
+      0.9231
+    ],
+    [
+      0.9535,
+      0.9655,
+      0.9715,
+      0.9526,
+      0.9406,
+      0.9345,
+      0.9363,
+      0.9394,
+      0.9374,
+      0.9695,
+      1.0,
+      0.9244,
+      0.9465,
+      0.9213
+    ],
+    [
+      0.9494,
+      0.9502,
+      0.9477,
+      0.9458,
+      0.9275,
+      0.9244,
+      0.9257,
+      0.9342,
+      0.9258,
+      0.9232,
+      0.9244,
+      1.0,
+      0.9206,
+      0.9414
+    ],
+    [
+      0.9359,
+      0.9516,
+      0.9518,
+      0.9454,
+      0.9423,
+      0.9376,
+      0.9391,
+      0.94,
+      0.9402,
+      0.9428,
+      0.9465,
+      0.9206,
+      1.0,
+      0.9078
+    ],
+    [
+      0.977,
+      0.968,
+      0.9583,
+      0.9389,
+      0.9237,
+      0.9078,
+      0.9108,
+      0.9475,
+      0.9177,
+      0.9231,
+      0.9213,
+      0.9414,
+      0.9078,
+      1.0
+    ]
+  ]
+}

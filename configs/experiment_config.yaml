@@ -1,0 +1,23 @@
+project:
+  name: netflix-rmse-research
+  seed: 42
+  root_dir: E:/netflix-rmse-research
+
+data:
+  raw_archive: data/raw/nf_prize_dataset.tar.gz
+  processed_dir: data/processed
+  val_ratio_of_probe: 0.5
+  min_rating: 1.0
+  max_rating: 5.0
+
+hardware:
+  numba_threads: 12
+  torch_device: cuda
+  use_amp: true
+
+paths:
+  checkpoints_dir: checkpoints
+  logs_dir: logs
+  results_dir: results
+  predictions_dir: results/predictions
+  figures_dir: results/figures

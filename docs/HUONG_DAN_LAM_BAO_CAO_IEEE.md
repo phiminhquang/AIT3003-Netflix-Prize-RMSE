@@ -15,8 +15,9 @@ Toàn bộ gói kết quả từ máy chủ VPS RTX 3090 (`netflix-rmse-research
 | **1** | [`RESEARCH_REPORT.md`](../RESEARCH_REPORT.md) | **Nguồn văn bản chính:** dòng `1–100` là kết quả cuối **RTX 3090**; dòng `102–309` chứa **EDA chi tiết**, bảng tổng quan 10 phương pháp, phân tích lỗi theo lát cắt user/phim/năm, **13 tài liệu tham khảo học thuật** (Koren 2008/2009, Salakhutdinov 2007, Sedhain 2015, Rendle 2020...) và Q&A phản biện. |
 | **2** | [`results/final_evaluation_3090.json`](../results/final_evaluation_3090.json) | **Số liệu chuẩn 100% (RTX 3090):** điểm Val của 38 mô hình, danh sách đủ **96 đặc trưng meta**, trọng số Level-3, bảng Ablation 7 dòng, bảng lỗi 1–5 sao trên `probe_test`, ghi chú minh bạch XGBoost CPU fallback. |
 | **3** | [`results/final_summary_table_3090.csv`](../results/final_summary_table_3090.csv) | Bảng 44 dòng (38 base + 6 ensemble) gọn để xuất thẳng thành `\begin{table}` trong LaTeX. |
-| **4** | [`slides/Netflix_Prize_RTX3090_Presentation.html`](../slides/Netflix_Prize_RTX3090_Presentation.html) | **Bố cục lập luận & đối chiếu mốc BellKor `0.8567`** (tải về mở trình duyệt xem 12 slide + bấm phím `N` để xem Speaker Notes). |
-| **5** | [`results/figures/*.png`](../results/figures/) | **6 ảnh biểu đồ PNG gốc** chèn trực tiếp vào báo cáo LaTeX (`\includegraphics[width=\columnwidth]{../results/figures/...}`). |
+| **4** | [**Slide Canva chính thức**](https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit) | **Slide thuyết trình chính thức đã dùng trên lớp** — bám theo bố cục/mạch trình bày chính thức này và xuất PDF từ Canva khi nộp UET Portal. |
+| **5** | [`slides/Netflix_Prize_RTX3090_Presentation.html`](../slides/Netflix_Prize_RTX3090_Presentation.html) | **Bản slide HTML tham khảo** *(không phải bản chiếu chính thức)* — dùng để tham khảo thêm bảng đối chiếu mốc BellKor `0.8567`, Speaker Notes (phím `N`) và Q&A chi tiết. |
+| **6** | [`results/figures/*.png`](../results/figures/) | **6 ảnh biểu đồ PNG gốc** chèn trực tiếp vào báo cáo LaTeX (`\includegraphics[width=\columnwidth]{../results/figures/...}`). |
 
 ---
 
@@ -84,7 +85,7 @@ Hãy viết báo cáo khoa học hoàn chỉnh theo định dạng chuẩn IEEE 
 NGUỒN SỰ THẬT DUY NHẤT (tuyệt đối không bịa thêm số liệu):
 1. File RESEARCH_REPORT.md (ưu tiên phần RTX 3090 dòng 1–100 làm kết quả chính, lấy EDA / tổng quan học thuật / tài liệu tham khảo từ phần dưới).
 2. File results/final_evaluation_3090.json và results/final_summary_table_3090.csv.
-3. File slides/Netflix_Prize_RTX3090_Presentation.html (để giữ đúng mạch lập luận và phần đối chiếu mốc BellKor 0.8567).
+3. Slide Canva chính thức đã thuyết trình trên lớp (https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit) và bản tham khảo chi tiết slides/Netflix_Prize_RTX3090_Presentation.html (để giữ đúng mạch lập luận và phần đối chiếu mốc BellKor 0.8567).
 
 RÀNG BUỘC BẮT BUỘC:
 - Kết quả chính thức là VPS RTX 3090: Held-Out probe_test RMSE = 0.878560, MAE = 0.673494 (Val Nested OOF = 0.877968), 38 mô hình cơ sở thuộc 6 họ, Super-Ensemble 3 tầng (96 đặc trưng meta, 71.6% Residual Meta-MLP GPU + 28.4% XGBoost CPU fallback). Nêu mốc Laptop RTX 3050 (0.88431) như Giai đoạn 1 để so sánh nâng cấp.
@@ -99,5 +100,5 @@ RÀNG BUỘC BẮT BUỘC:
 
 - [ ] Biên dịch file `.tex` thành `.pdf`, kiểm tra không tràn lề cột IEEE và hình ảnh hiển thị sắc nét.
 - [ ] Push file `.tex` và `.pdf` vào thư mục [`report/`](../report/) trên repo này.
-- [ ] Xuất bản PDF cho slide từ [`slides/Netflix_Prize_RTX3090_Presentation.html`](../slides/Netflix_Prize_RTX3090_Presentation.html) (nếu thầy muốn file `.pdf` kèm `.html`).
+- [ ] Xuất bản PDF cho **Slide thuyết trình chính thức từ Canva** (https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit) để nộp UET Portal và lưu kèm vào thư mục [`slides/`](../slides/) nếu cần. *(Lưu ý: `Netflix_Prize_RTX3090_Presentation.html` chỉ là bản tham khảo).*
 - [ ] Kiểm tra quyền truy cập GitHub: nếu cần giảng viên mở link trực tiếp từ UET Portal mà không phải add tài khoản thầy, chuyển repo từ **Private → Public** trước khi nộp!

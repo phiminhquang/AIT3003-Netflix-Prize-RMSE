@@ -1,8 +1,8 @@
 # Thư mục Slide Thuyết trình
 
 ## 1. Slide thuyết trình CHÍNH THỨC (đã dùng báo cáo trên lớp)
-- **Link Canva:** https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit
-- **Cách dùng:** Mở link Canva trên để xem đúng bản nhóm đã dùng thuyết trình, và xuất PDF từ bản này khi nộp bài lên UET Portal (`2627I_AIT3003_1`). Nếu đã tải file PDF/PPTX từ Canva về, có thể commit luôn vào thư mục `slides/` này.
+- **File PDF chính thức:** [`AIT3003_Nhom4_Slide_ThuyetTrinh.pdf`](./AIT3003_Nhom4_Slide_ThuyetTrinh.pdf) *(34 trang — xuất từ bản Canva)*
+- **Link Canva gốc:** https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit
 
 ## 2. Slide HTML tham khảo (chỉ dùng tham khảo số liệu & Q&A)
 - **File:** [`Netflix_Prize_RTX3090_Presentation.html`](./Netflix_Prize_RTX3090_Presentation.html)

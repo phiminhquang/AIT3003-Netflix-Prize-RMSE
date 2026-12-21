@@ -13,23 +13,24 @@
 👉 **Xem ngay file hướng dẫn viết báo cáo IEEE LaTeX chi tiết tại:** **[docs/HUONG_DAN_LAM_BAO_CAO_IEEE.md](./docs/HUONG_DAN_LAM_BAO_CAO_IEEE.md)**  
 *(Có sẵn bảng đối chiếu số liệu chuẩn tránh nhầm lẫn, khung mục IEEE 2 cột, danh sách hình vẽ & bảng cần chèn, và prompt mẫu đưa vào Claude/AI để xuất LaTeX chuẩn không bịa số).*
 
-### Tóm tắt nhanh các tệp quan trọng nhất để viết báo cáo & nộp bài:
-1. **Slide thuyết trình CHÍNH THỨC (bản đã dùng thuyết trình trên lớp — Canva):**  
-   → [**Mở Slide Canva chính thức**](https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit) *(dùng bản này để đối chiếu bố cục bài trình bày và xuất PDF nộp UET Portal)*.
-2. **Slide HTML tham khảo (chỉ để tham khảo chi tiết số liệu & xem offline):**  
+### Tóm tắt nhanh các tệp quan trọng nhất (Báo cáo, Slide & Dữ liệu thực nghiệm):
+1. **Báo cáo Seminar chính thức (PDF):**  
+   → [`report/AIT3003_Nhom4_BaoCaoSeminar.pdf`](./report/AIT3003_Nhom4_BaoCaoSeminar.pdf) *(35 trang LaTeX — Nhóm 4, lớp `2627I_AIT3003_1`)*.
+2. **Slide thuyết trình CHÍNH THỨC (PDF đã xuất từ bản Canva thuyết trình trên lớp):**  
+   → [`slides/AIT3003_Nhom4_Slide_ThuyetTrinh.pdf`](./slides/AIT3003_Nhom4_Slide_ThuyetTrinh.pdf) *(hoặc [**Mở bản gốc Canva**](https://www.canva.com/design/DAHZu9NZnPU/PGGpg4DsLh-mOGE5bbpE4w/edit))*.
+3. **Slide HTML tham khảo (chỉ để tham khảo chi tiết số liệu & xem offline):**  
    → [`slides/Netflix_Prize_RTX3090_Presentation.html`](./slides/Netflix_Prize_RTX3090_Presentation.html) *(bản tham khảo 12 trang offline, có nhúng đủ 6 biểu đồ PNG + Q&A + Speaker Notes — bấm `N` xem ghi chú, `G` mở mục lục)*.
-3. **Báo cáo nghiên cứu đầy đủ (nguồn chữ chính cho báo cáo IEEE):**  
+4. **Báo cáo nghiên cứu đầy đủ (nguồn chữ chi tiết cho phần thực nghiệm Netflix Prize):**  
    → [`RESEARCH_REPORT.md`](./RESEARCH_REPORT.md)  
    - **Dòng 1–100:** Kết quả chính thức **Giai đoạn 2 — VPS RTX 3090 (`0.878560`, 38 mô hình)** *(đây là kết quả chính cuối cùng!)*.
    - **Dòng 102–309:** Hồ sơ đầy đủ **Giai đoạn 1 — Laptop RTX 3050 (`0.88431`, 14 mô hình)**, gồm EDA chi tiết, tổng quan học thuật 10 phương pháp, phân tích lỗi theo nhóm user/phim/năm, 13 tài liệu tham khảo học thuật đã kiểm chứng và bộ Q&A phản biện.
-4. **Toàn bộ gói kết quả VPS RTX 3090 (`netflix-rmse-research-rtx3090-final.zip` — đủ 116 file đã giải nén trực tiếp vào repo này!):**
+5. **Toàn bộ gói kết quả VPS RTX 3090 (`netflix-rmse-research-rtx3090-final.zip` — đủ 116 file đã giải nén trực tiếp vào repo này!):**
    - Bảng tổng hợp 38 mô hình + 6 tầng Ensemble (RTX 3090): [`results/final_summary_table_3090.csv`](./results/final_summary_table_3090.csv)
    - JSON đầy đủ (Validation 38 mô hình, 96 đặc trưng Stacking, trọng số 5-fold Nested CV, Ablation theo họ, lỗi theo 1–5 sao): [`results/final_evaluation_3090.json`](./results/final_evaluation_3090.json)
    - Bằng chứng chấm điểm `probe_test` 1 lần duy nhất (Phase 6) & chữ ký niêm phong SHA-256: [`results/phase6_score.json`](./results/phase6_score.json) và [`results/phase6_opened.json`](./results/phase6_opened.json)
    - **6 biểu đồ PNG chất lượng cao sẵn sàng chèn vào LaTeX (`\includegraphics`):** thư mục [`results/figures/`](./results/figures/)
    - Nhật ký toàn bộ thực nghiệm (kể cả lỗi overfit & sửa bug NaN C++): [`EXPERIMENT_LOG.md`](./EXPERIMENT_LOG.md)
    - Log chạy thực tế trên VPS & kết quả **16/16 unit tests PASS**: [`logs/pytest_final.log`](./logs/pytest_final.log), [`logs/finish4.console`](./logs/finish4.console)
-5. **Thư mục lưu báo cáo nhóm:** đẩy file `.tex` và `.pdf` hoàn chỉnh vào [`report/`](./report/).
 
 > ⚠️ **Lưu ý quan trọng tránh nhầm số khi viết báo cáo:**  
 > Trong thư mục `results/` có cả file kết quả **Giai đoạn 1 (Laptop RTX 3050 cũ)** không có hậu tố `_3090` (`final_summary_table.csv`, `final_evaluation.json` → `0.88431`) và file **Giai đoạn 2 (VPS RTX 3090 cuối cùng)** có hậu tố `_3090` (`final_summary_table_3090.csv`, `final_evaluation_3090.json` → **`0.878560`**). Khi viết báo cáo hãy dùng **mốc RTX 3090 (`0.878560`) làm kết quả chính**, và đặt mốc Laptop RTX 3050 (`0.88431`) làm **mốc đối chứng Giai đoạn 1** để thể hiện quá trình nâng cấp hệ thống!
@@ -98,10 +99,13 @@ AIT3003-Netflix-Prize-RMSE/
 │   └── HUONG_DAN_LAM_BAO_CAO_IEEE.md        # ★ HƯỚNG DẪN CHI TIẾT CHO NHÓM VIẾT BÁO CÁO IEEE LATEX
 │
 ├── slides/
-│   ├── README.md                                # ★ Link Slide Canva CHÍNH THỨC đã thuyết trình + ghi chú bản tham khảo
+│   ├── README.md                                # ★ Chỉ mục slide thuyết trình chính thức & bản tham khảo
+│   ├── AIT3003_Nhom4_Slide_ThuyetTrinh.pdf      # ★ Slide thuyết trình CHÍNH THỨC (PDF xuất từ Canva)
 │   └── Netflix_Prize_RTX3090_Presentation.html  # Bản slide HTML tham khảo offline (nhúng đủ 6 biểu đồ + Q&A + Notes)
 │
-├── report/                                  # ★ Nơi nhóm commit báo cáo IEEE (.tex & .pdf) trước 12h 22/12/2026
+├── report/
+│   ├── README.md                                # Chỉ mục báo cáo nhóm
+│   └── AIT3003_Nhom4_BaoCaoSeminar.pdf          # ★ Báo cáo Seminar CHÍNH THỨC của Nhóm 4 (35 trang PDF)
 │
 ├── results/                                 # Toàn bộ số liệu thực nghiệm (đã giải nén từ gói ZIP VPS cuối)
 │   ├── final_evaluation_3090.json           # ★ JSON kết quả chính thức RTX 3090 (38 models, 96 features, ablation, test)

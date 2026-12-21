@@ -1,3 +1,3 @@
-# Thư mục lưu báo cáo IEEE (LaTeX & PDF)
+# Thư mục Báo cáo Seminar (Nhóm 4 — `2627I_AIT3003_1`)
 
-Các thành viên commit mã nguồn `.tex` và file báo cáo `.pdf` cuối cùng vào thư mục này trước 12:00 ngày 22/12/2026.
+- **Báo cáo PDF chính thức:** [`AIT3003_Nhom4_BaoCaoSeminar.pdf`](./AIT3003_Nhom4_BaoCaoSeminar.pdf) *(35 trang LaTeX — Hệ thống Gợi ý & Thực nghiệm Netflix Prize RMSE)*
